@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.grafica360graus.com.br/sitemap.xml
